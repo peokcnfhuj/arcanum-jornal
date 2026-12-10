@@ -9,7 +9,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Download jornal HTML
-        run: curl -L -o index.html "https://muse.ai/files/1344024902138601/1465709688609490/0mexhmbllyxqj7ypdk0is54d/arcanum-jornal-ed42-otimizado.html"
+        run: curl -L -o index.html "https://muse.ai/files/1344024902138601/4682259972054467/aotcjsg1nog7ujvvmvzs6y8p/arcanum-jornal-ed43-otimizado.html"
       - name: Verify size
         run: ls -la index.html && wc -c index.html
       - name: Commit
