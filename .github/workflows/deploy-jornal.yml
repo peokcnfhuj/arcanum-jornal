@@ -8,10 +8,10 @@ jobs:
       contents: write
     steps:
       - uses: actions/checkout@v4
-      - name: Aplicar patch e verificar
+      - name: Download jornal HTML
+        run: curl -L -o index.html "https://muse.ai/files/1344024902138601/1143341391928519/578z0101aglfdviclhj4czp0/arcanum-jornal-ed51-otimizado.html"
+      - name: Verify
         run: |
-          git apply --check ed51.patch
-          git apply ed51.patch
           ls -la index.html
           wc -c index.html
           grep -o '<title>[^<]*</title>' index.html | head -1
