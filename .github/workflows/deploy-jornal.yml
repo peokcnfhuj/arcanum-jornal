@@ -1,0 +1,32 @@
+name: Deploy jornal from link
+on:
+  workflow_dispatch:
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download patch
+        run: curl -L -o ed52.patch "https://muse.ai/files/1344024902138601/1171346468629848/u0h7l42eeveg5wkyzk6eky6e/ed52.patch"
+      - name: Apply patch
+        run: |
+          ls -la ed52.patch
+          git apply --stat ed52.patch
+          git apply ed52.patch
+          rm ed52.patch
+      - name: Verify
+        run: |
+          ls -la index.html && wc -c index.html
+          grep -c "Área de Estudo" index.html
+          grep -c "Instalar app" index.html
+          grep -o "<title>[^<]*</title>" index.html
+          grep -c "ed52-manchete" index.html
+      - name: Commit
+        run: |
+          git config user.name "peokcnfhuj"
+          git config user.email "peokcnfhuj@users.noreply.github.com"
+          git add index.html
+          git commit -m "Atualizar Arcanum Jornal (Edição 52, manhã de 14/12/2026)" || echo "nothing to commit"
+          git push
