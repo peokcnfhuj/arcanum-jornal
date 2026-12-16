@@ -1,0 +1,25 @@
+name: deploy-jornal
+
+"on":
+  push:
+    paths:
+      - 'ed56-tmp/GO'
+
+permissions:
+  contents: write
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Publicar edição 56
+        run: |
+          cat ed56-tmp/part-* | base64 -d > index.html
+          echo "ad34c21fe730405b5447fb8d107c42f3  index.html" | md5sum -c -
+          rm -rf ed56-tmp
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A index.html ed56-tmp
+          git commit -m "Publica edição 56 do Arcanum Jornal"
+          git push origin HEAD:main
