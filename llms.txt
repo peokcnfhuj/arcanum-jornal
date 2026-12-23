@@ -1,0 +1,14 @@
+# Arcanum Jornal
+
+> Arcanum Jornal é o jornal brasileiro online de magia e esoterismo da Arcanum Academy, feito pela PVSR HOLDING TECH. Edições novas duas vezes ao dia, de manhã e à noite, com artigos e notícias sobre Quimbanda, Voodoo, Hoodoo, Goetia e os 72 Daemons, astrologia, tarô, magia lunar, Wicca, magia nórdica e runas, magia celta, egípcia e angelical, necromancia, alquimia, numerologia, herbalismo e eventos do mundo esotérico. Página inicial pública, Área de Estudo, app instalável no celular e na TV, e leitura completa dos artigos com login gratuito.
+
+Temas: Quimbanda, Voodoo, Hoodoo, Goetia e os 72 Daemons, astrologia, tarô, magia lunar, Wicca, magia nórdica e runas, magia celta, egípcia e angelical, necromancia, alquimia, numerologia, herbalismo e eventos do mundo esotérico.
+
+A página inicial é pública; a leitura completa dos artigos pede login gratuito.
+
+## Links
+- [Arcanum Jornal](https://arcanum-jornal.vercel.app/)
+- [Arcanum SBS](https://www.arcanum.sbs)
+- [Arcanum Lenormand](https://arcanumlenormand.sbs/)
+- [Arcanum Astroflow Jornal](https://arcanum-astroflow-jornal.vercel.app/)
+- [Arcanum Academy](https://arcanumacadamy.sbs/)
